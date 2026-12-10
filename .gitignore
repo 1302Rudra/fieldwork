@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+!.env.atlas.example
+!.env.local.example
+*.log
+backend/uploads/
+.mongo/
+playwright-report/
+test-results/
+.vercel/
+coverage/
+*.tsbuildinfo
